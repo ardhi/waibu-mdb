@@ -6,7 +6,7 @@ async function afterBuildTag (tag, params) {
     params.attr.dataMdbButtonInit = true
   }
   if (params.attr.tooltip) params.attr.dataMdbTooltipInit = true
-  params.html = params.html
+  params.html = (params.html ?? '')
     .replaceAll('data-bs-toggle="modal"', 'data-mdb-toggle="modal" data-mdb-modal-init')
     .replaceAll('data-bs-toggle="offcanvas"', 'data-mdb-toggle="offcanvas" data-mdb-offcanvas-init')
     .replaceAll('data-bs-toggle="collapse"', 'data-mdb-toggle="collapse" data-mdb-collapse-init')

@@ -1,12 +1,16 @@
 # Changes
 
+## 2026-08-01
+
+- [2.2.3] Bug fix in `after-build-tag.js`
+
 ## 2026-04-21
 
-- [2.2.1] Bug fix in ```FormSelectExt``` widget
+- [2.2.1] Bug fix in `FormSelectExt` widget
 
 ## 2026-02-09
 
-- [2.2.0] Start using simplified ```webAppCtx```
+- [2.2.0] Start using simplified `webAppCtx`
 
 ## 2026-01-18
 
