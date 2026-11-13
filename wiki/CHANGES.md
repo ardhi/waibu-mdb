@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-11-13
+
+- [2.2.4] Bug fix in `after-build-tag.js`
+
 ## 2026-08-01
 
 - [2.2.3] Bug fix in `after-build-tag.js`

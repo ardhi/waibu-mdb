@@ -12,6 +12,7 @@ async function afterBuildTag (tag, params) {
     .replaceAll('data-bs-toggle="collapse"', 'data-mdb-toggle="collapse" data-mdb-collapse-init')
     .replaceAll('data-bs-toggle="tooltip"', 'data-mdb-toggle="tooltip" data-mdb-tooltip-init')
     .replaceAll('data-bs-toggle="dropdown"', 'data-mdb-toggle="dropdown" data-mdb-dropdown-init data-mdb-ripple-init')
+    .replaceAll(' class="carousel ', ' data-mdb-carousel-init data-mdb-ride="carousel" class="carousel ')
     .replaceAll('data-bs-', 'data-mdb-')
   return params
 }
