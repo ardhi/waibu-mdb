@@ -1,5 +1,10 @@
 # Changes
 
+
+## 2026-11-26
+
+- [2.2.5] Bug fix in dark mode handling
+
 ## 2026-11-13
 
 - [2.2.4] Bug fix in `after-build-tag.js`
