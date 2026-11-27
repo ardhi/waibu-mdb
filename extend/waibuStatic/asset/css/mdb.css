@@ -1,3 +1,47 @@
+[data-mdb-theme=dark] .maplibregl-ctrl-group,
+[data-mdb-theme=dark] .maplibregl-ctrl-attrib,
+[data-mdb-theme=dark] .maplibregl-ctrl-scale,
+[data-mdb-theme=dark] .maplibregl-popup-content,
+[data-mdb-theme=dark] .maplibregl-ctrl-widget,
+[data-mdb-theme=dark] .maplibregl-ctrl-mouse-position {
+  background-color: var(--mdb-body-bg);
+  color: var(--mdb-body-color);
+}
+
+[data-mdb-theme=dark] .maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+[data-mdb-theme=dark] .maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+[data-mdb-theme=dark] .maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: var(--mdb-body-bg);
+}
+[data-mdb-theme=dark] .maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: var(--mdb-body-bg);
+}
+[data-mdb-theme=dark] .maplibregl-popup-anchor-right .maplibregl-popup-tip  {
+  border-left-color: var(--mdb-body-bg);
+}
+[data-mdb-theme=dark] .maplibregl-popup-anchor-top .maplibregl-popup-tip,
+[data-mdb-theme=dark] .maplibregl-popup-anchor-top-right .maplibregl-popup-tip,
+[data-mdb-theme=dark] .maplibregl-popup-anchor-top-left .maplibregl-popup-tip {
+  border-bottom-color: var(--mdb-body-bg);
+}
+
+[data-mdb-theme=dark] .maplibregl-ctrl-attrib a {
+  color: rgba(var(--mdb-link-color-rgb), var(--mdb-link-opacity, 1))
+}
+
+[data-mdb-theme=dark] .maplibregl-ctrl button .maplibregl-ctrl-icon,
+[data-mdb-theme=dark] .maplibregl-ctrl-attrib-button {
+  filter: invert(100%);
+}
+
+[data-mdb-theme=dark] .maplibregl-ctrl-group button+button {
+  border-top: 1px solid #5c5c5c;
+}
+
+[data-mdb-theme=dark] .maplibregl-ctrl-wmaps.widget {
+  background-color: rgba(33, 37, 41, 0.85) !important;
+}
+
 .wmaps {
   background-image: url(../images/universe.jpg);
 }

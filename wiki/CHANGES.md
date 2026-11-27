@@ -1,6 +1,10 @@
 # Changes
 
 
+## 2026-11-27
+
+- [2.2.6] Bug fix in dark mode handling for maps
+
 ## 2026-11-26
 
 - [2.2.5] Bug fix in dark mode handling
