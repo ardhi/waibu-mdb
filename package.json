@@ -1,6 +1,6 @@
 {
   "name": "waibu-mdb",
-  "version": "2.2.6",
+  "version": "2.3.0",
   "description": "MDB suport for Waibu MPA",
   "main": "index.js",
   "scripts": {
